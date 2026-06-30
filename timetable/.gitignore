@@ -1,0 +1,8 @@
+# Ignore database configuration
+config.php
+
+# Ignore system files
+.DS_Store
+
+# Ignore any local log files
+*.log
